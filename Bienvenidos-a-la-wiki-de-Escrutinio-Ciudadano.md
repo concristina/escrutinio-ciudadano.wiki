@@ -1,9 +1,11 @@
-# Bienvenidos a la wiki de Escrutinio Ciudadano
 
 - [[Guia de desarrollo]]
 - [[Arquitectura]] 
 - [[Modelo de datos]]
-- [[Objetivos]]  
+- [[Objetivos generales]]: qué buscamos con esta aplicación, quiene la usaran, será publica o partidaria? 
+- [[Análisis de requerimientos]] 
 - [[Infraestructura]]
 
-- [[ideas]]
+- [[Ideas]]
+
+- [[Recursos]]: Aplicaciones similares
