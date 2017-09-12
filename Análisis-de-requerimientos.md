@@ -2,6 +2,8 @@
 
 En cuanto un fiscal o autoridad de mesa tiene actas, les saca fotos y las "sube" via web/app (o las manda a un mail o por whatsapp). Cada una de esas actas se catalogan (de qué mesa es) y quedan en cola para ser cargadas por voluntarios que están online (via web o app). Al voluntario le van llegando actas a llenar, y el propio sistema va regulando cuales priorizar, en funcion de las actas disponibles y la informacion ya relevada. Los datos que se releven se pueden contrastar con los oficiales a medida que estén disponibles. 
 
+** Video Demo/PoC
+
 ## Roles
 
 - Administrador: tiene acceso al `/admin` y permisos de superusuario para todos los modelos. Puede ver resultados. 
@@ -12,6 +14,13 @@ En cuanto un fiscal o autoridad de mesa tiene actas, les saca fotos y las "sube"
 - Fiscales: suben/envian (mecanismo/s a definir) fotos de los documentos asociados a una mesa que permiten la carga de datos. 
 
 # Etapas de Funcionamiento
+## Configuración de entidades
+ - Usuarios
+ - Escuelas
+   - Geolocalizar escuelas
+ - Mesas de cada escuela
+ - Importar mesas / escuelas. ¿ de que formato?
+ - Provincias / ciudades
 
 ## Subida de Imágenes
 
@@ -25,7 +34,6 @@ Se debería permitir subir foto de cualquiera de los documentos que se generan d
  - Certificado de Escrutinio,
  - Telegrama,
  - ¿Acta de fiscal? Esta es la copia que se lleva cada fiscal, que probablemente también tenga la firma de los otros fiscales y el presidente
-
 
 
 ## Transcripcion / Carga de datos
@@ -43,16 +51,27 @@ Llamamos Carga de datos a dar lectura al texto manuscrito en un Acta/Certificado
  - Al Fiscal/Autoridad que subió la imagen debería asignarsele esa mesa para transcribir. 
  - A los Voluntarios que van ingresando deberían asignarseles las mesas que tengan menos lecturas
 
-### Confianza de las cargas
+### Confianza/Validación de las cargas
  - Debería haber alguna estrategia para detectar malos cargadores. Basandose en:
    - Comparación de la carga con el resto de las cargas para esa misma celda
    - Identificar al usuario que carga por su login o IP
+ - Ranking de confianza a voluntarios
 
 ## Visualización
+ - Visualización de resultados similar al sitio oficial
+ - Visualización de resultados de cargos locales
+ - Visualización por Frente / Interna
+ - Geo-Visualización sobre mapa http://democraciaconcodigos.github.io/proyectos/
+ - Tablero de control: Permite visualizar una tabla con todas las mesas de una región (ciudad) coloreandolas por estado (sin foto, foto subida pero no transcripta, menos de N=3 transcripciones, más de N transcripciones)
 
- - Tablero de control: Permite visualizar una tabla con todas las mesas de una región (ciudad) coloreandolas por estado (sin foto, foto subida pero no transcripta, menos de 3 transcripciones, más de N transcripciones)
+
+## Comparación con sistema oficial
+ - Buscar algún proyecto existente que haga esto
+ - Registrar avance de carga para una ciudad puntual
+ - Registrar cuándo suben cada mesa/telegrama
 
 ## Sindicación de servidores
+El sistema podría pensarse desde el principio como una red de servidores que cubran regiones y aporten los datos resumidos a un sistema central, o de forma distribuida se pasen los datos en un esquema p2p o mesh.
 
 ## Ideas
 
