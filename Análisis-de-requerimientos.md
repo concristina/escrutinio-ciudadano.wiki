@@ -11,12 +11,25 @@ En cuanto un fiscal o autoridad de mesa tiene actas, les saca fotos y las "sube"
   - Voluntario anónimo (se puede pedir login con google o facebook ¿? )
 - Fiscales: suben/envian (mecanismo/s a definir) fotos de los documentos asociados a una mesa que permiten la carga de datos. 
 
-# Funcionamiento
+# Etapas de Funcionamiento
 
 ## Subida de Imágenes
 
+En cuanto un fiscal o autoridad de mesa tiene actas, les saca fotos y las "sube" via web/app (o las manda a un mail o por whatsapp). Lo ideal es que al subir la imagen se haga un etiquetado mínimo (de qué distrito/mesa es)
+
+### Tipos de documentos que se pueden subir
+Sería bueno que varios partidos y autoridades de mesa usen el sistema, por lo que podrían subirse varias imágenes de un mismo documento. 
+
+Se debería permitir subir foto de cualquiera de los documentos que se generan durante un escrutinio de mesa, en orden de importancia son:
+ - Acta de Escrutinio,
+ - Certificado de Escrutinio,
+ - Telegrama,
+ - ¿Acta de fiscal? Esta es la copia que se lleva cada fiscal, que probablemente también tenga la firma de los otros fiscales y el presidente
+
+
 
 ## Transcripcion / Carga de datos
+### Transcripcion
 Llamamos Carga de datos a dar lectura al texto manuscrito en un Acta/Certificado/Telegrama y digitalizarlo para que pueda ser almacenado en la base de datos y computado.
 
  - Opción 1: El voluntario ve toda el acta, y carga cada uno de los valores en el textbox correspondiente
@@ -25,9 +38,21 @@ Llamamos Carga de datos a dar lectura al texto manuscrito en un Acta/Certificado
     - Proyecto RECON de Democracia con Códigos 2013 https://github.com/democraciaconcodigos/recon
     - Deep Learning
 
+### Asignación de acta a Voluntario/Fiscal
+
+ - Al Fiscal/Autoridad que subió la imagen debería asignarsele esa mesa para transcribir. 
+ - A los Voluntarios que van ingresando deberían asignarseles las mesas que tengan menos lecturas
+
+### Confianza de las cargas
+ - Debería haber alguna estrategia para detectar malos cargadores. Basandose en:
+   - Comparación de la carga con el resto de las cargas para esa misma celda
+   - Identificar al usuario que carga por su login o IP
+
 ## Visualización
 
  - Tablero de control: Permite visualizar una tabla con todas las mesas de una región (ciudad) coloreandolas por estado (sin foto, foto subida pero no transcripta, menos de 3 transcripciones, más de N transcripciones)
+
+## Sindicación de servidores
 
 ## Ideas
 
